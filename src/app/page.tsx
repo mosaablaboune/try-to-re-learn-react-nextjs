@@ -1,13 +1,13 @@
 'use client'
 
-import ContactForm from "@/components/ContactForm";
 
 // import Counter from "@/components/Counter";
 // import Clock from "@/components/Clock";
 // import Button from "@/components/Button"
 // import UserProfile from "@/components/UserProfile";
 // import TodoList from "@/components/TodoList";
-
+// import ContactForm from "@/components/ContactForm";
+import ThemeToggle from '@/components/ThemeToggle'
 export default function Home() {
   return (
     <div className="">
@@ -36,7 +36,8 @@ export default function Home() {
       <TodoList />
       </div> */}
 
-      <ContactForm />
+      {/* <ContactForm /> */}
+      <ThemeToggle />
     </div>
   );
 }
