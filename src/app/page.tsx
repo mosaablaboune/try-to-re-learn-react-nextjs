@@ -7,7 +7,10 @@
 // import UserProfile from "@/components/UserProfile";
 // import TodoList from "@/components/TodoList";
 // import ContactForm from "@/components/ContactForm";
-import ThemeToggle from '@/components/ThemeToggle'
+// import ThemeToggle from '@/components/ThemeToggle'
+import NotesWidget from '@/components/NotesWidget'
+
+
 export default function Home() {
   return (
     <div className="">
@@ -37,7 +40,8 @@ export default function Home() {
       </div> */}
 
       {/* <ContactForm /> */}
-      <ThemeToggle />
+      {/* <ThemeToggle /> */}
+      <NotesWidget />
     </div>
   );
 }
